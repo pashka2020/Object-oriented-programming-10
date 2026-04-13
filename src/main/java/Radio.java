@@ -19,14 +19,14 @@ public class Radio {
         }
     }
 
+    public int getCurrentStation() {
+        return currentStation;
+    }
+
     public void setCurrentStation(int station) {
         if (station >= 0 && station <= 9) {
             currentStation = station;
         }
-    }
-
-    public int getCurrentStation() {
-        return currentStation;
     }
 
     public void increaseVolume() {
